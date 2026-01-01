@@ -5,3 +5,4 @@ Photos/
 venv/
 *.log
 *.xlsx
+getImages.spec
